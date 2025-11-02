@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides access to PostgreSQL database schemas and metadata. This server allows Cursor and other MCP-compatible tools to explore your database structure, inspect table schemas, and understand relationships.
 
+<a href="https://glama.ai/mcp/servers/@sbfulfil/pg-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@sbfulfil/pg-mcp/badge" alt="PostgreSQL Server MCP server" />
+</a>
+
 ## Features
 
 - **List Tables**: Get all tables in a schema with basic information
@@ -185,4 +189,4 @@ npm run dev
 
 ## License
 
-MIT License - see LICENSE file for details. 
+MIT License - see LICENSE file for details.
